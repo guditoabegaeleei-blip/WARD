@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Wellmeadows Hospital System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2>🏥 Wellmeadows</h2>
+    <ul>
+      <li>Dashboard</li>
+      <li>Patients</li>
+      <li>Staff</li>
+      <li class="active">Wards</li>
+      <li>Appointments</li>
+      <li>Medications</li>
+      <li>Supplies</li>
+    </ul>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <h1>Ward Management</h1>
+    <p class="subtitle">Manage beds, patients, and ward allocation</p>
+
+    <!-- SUMMARY -->
+    <div class="summary">
+      <div class="card">
+        <h3>Total Wards</h3>
+        <p id="totalWards"></p>
+      </div>
+
+      <div class="card">
+        <h3>Total Beds</h3>
+        <p id="totalBeds"></p>
+      </div>
+
+      <div class="card">
+        <h3>Occupied Beds</h3>
+        <p id="occupiedBeds"></p>
+      </div>
+
+      <div class="card">
+        <h3>Vacant Beds</h3>
+        <p id="vacantBeds"></p>
+      </div>
+    </div>
+
+    <!-- ADD PATIENT -->
+    <div class="form">
+      <h3>Assign Bed to Patient</h3>
+      <input type="text" id="patientName" placeholder="Patient Name">
+      <select id="wardSelect"></select>
+      <button onclick="assignPatient()">Assign Bed</button>
+    </div>
+
+    <!-- WARDS -->
+    <div id="wardsContainer" class="wards"></div>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
